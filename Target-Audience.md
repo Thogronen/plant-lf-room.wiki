@@ -1,9 +1,3 @@
-## **Target Audience**
-
-
---- 
-<br>  
-
 ### **Who are they?**
 
 The target audience for this project is everyone that'd like to have a little more green in their home or office, whether that is an experienced gardener or a novice.
